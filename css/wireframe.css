@@ -1,0 +1,206 @@
+/* ===============================
+   VARIABLES WIREFRAME
+   =============================== */
+:root {
+  --wf-1: #e0e0e0; /* blocs principaux */
+  --wf-2: #cfcfcf; /* secondaires */
+  --wf-3: #3a3535; /* boutons / icônes */
+}
+
+/* ===============================
+   RESET
+   =============================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+/* ===============================
+   FORMAT DESKTOP 1440 x 1024
+   =============================== */
+.page-wrapper {
+  width: 1440px;
+  min-height: 1024px;
+  margin: auto;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===============================
+   HEADER / FOOTER WIREFRAME
+   =============================== */
+.wf-header,
+.wf-footer {
+  height: 80px;
+  background: var(--wf-1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+}
+
+.wf-logo {
+  width: 120px;
+  height: 32px;
+  background: var(--wf-3);
+}
+
+.wf-icons {
+  display: flex;
+  gap: 16px;
+}
+
+.wf-icon {
+  width: 24px;
+  height: 24px;
+  background: var(--wf-2);
+}
+
+/* ===============================
+   MAIN WIREFRAME
+   =============================== */
+.wf-main {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  gap: 40px;
+}
+
+/* ===============================
+   BLOCS GÉNÉRIQUES
+   =============================== */
+.wf-block {
+  background: var(--wf-1);
+}
+
+.wf-title {
+  height: 40px;
+  background: var(--wf-2);
+}
+
+.wf-text {
+  height: 120px;
+  background: var(--wf-1);
+}
+
+.wf-button {
+  width: 200px;
+  height: 40px;
+  background: var(--wf-3);
+}
+
+/* ===============================
+   PAGE PRODUIT
+   =============================== */
+.wf-image-large {
+  flex: 1;
+  background: var(--wf-1);
+}
+
+.wf-product-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ===============================
+   PAGE COMMANDE
+   =============================== */
+.order-layout {
+  display: flex;
+  gap: 40px;
+}
+
+.wf-list {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.wf-item {
+  height: 100px;
+  background: var(--wf-1);
+}
+
+.wf-summary {
+  flex: 1;
+  background: var(--wf-2);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ===============================
+   PAGE ASSISTANCE
+   =============================== */
+.assistance-layout {
+  display: flex;
+  gap: 40px;
+}
+
+.wf-sidebar {
+  width: 300px;
+  background: var(--wf-2);
+}
+
+.wf-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ===============================
+   RESPONSIVE MOBILE iPhone 13/14
+   =============================== */
+@media (max-width: 390px) {
+
+  body {
+    background: #ffffff;
+  }
+
+  .page-wrapper {
+    width: 100%;
+    min-height: 0px;
+  }
+
+  .wf-header,
+  .wf-footer {
+    height: 64px;
+    padding: 0 24px;
+  }
+
+  .wf-main {
+    flex-direction: column;
+    padding: 24px;
+  }
+
+  .order-layout,
+  .assistance-layout {
+    flex-direction: column;
+  }
+
+  .wf-sidebar {
+    width: 100%;
+    height: 120px;
+  }
+
+  .wf-image-large {
+    height: 200px;
+  }
+
+  .wf-button {
+    width: 100%;
+  }
+
+}
