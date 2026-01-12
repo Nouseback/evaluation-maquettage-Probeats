@@ -52,15 +52,15 @@ body {
   background: var(--wf-3);
 }
 
-.wf-icons {
-  display: flex;
-  gap: 16px;
+.wf-nav {
+ display: flex;
+ text-align: center;
 }
 
-.wf-icon {
-  width: 24px;
-  height: 24px;
-  background: var(--wf-2);
+.wf-icons {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
 }
 
 /* ===============================
@@ -68,7 +68,7 @@ body {
    =============================== */
 .wf-main {
   flex: 1;
-  padding: 40px;
+  padding: 10px;
   display: flex;
   gap: 40px;
 }
@@ -100,6 +100,7 @@ body {
    PAGE PRODUIT
    =============================== */
 .wf-image-large {
+  width: 100%;
   flex: 1;
   background: var(--wf-1);
 }
